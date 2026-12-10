@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SWAYAM IKS — Handy Revision Notes &amp; Exam Question Bank</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <button class="brand-btn" data-route="home" type="button" aria-label="Go to Home Page">
+        <span class="brand-mark">IKS</span>
+        <span class="brand-text">
+          <strong>SWAYAM IKS Prep</strong>
+          <small>Handy Notes &amp; 52-Question Bank</small>
+        </span>
+      </button>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <button class="nav-pill active" data-route="home" type="button">Home</button>
+        <div class="nav-divider" aria-hidden="true"></div>
+        <button class="nav-pill" data-route="unit-1" type="button">Unit 1</button>
+        <button class="nav-pill" data-route="unit-2" type="button">Unit 2</button>
+        <button class="nav-pill" data-route="unit-3" type="button">Unit 3</button>
+        <button class="nav-pill" data-route="unit-4" type="button">Unit 4</button>
+        <div class="nav-divider" aria-hidden="true"></div>
+        <button class="nav-pill nav-bank" data-route="question-bank" type="button">Question Bank (52)</button>
+        <button class="nav-pill nav-mem" data-route="memory-sheet" type="button">⚡ Memory Sheet</button>
+      </nav>
+
+      <div class="topbar-actions">
+        <div class="search-wrap">
+          <input
+            type="search"
+            id="search-input"
+            class="search-input"
+            placeholder="Search notes or Q1–Q32..."
+            aria-label="Search SWAYAM notes and questions"
+            autocomplete="off"
+          />
+          <span class="search-shortcut" aria-hidden="true">/</span>
+          <div class="search-results" id="search-results" hidden></div>
+        </div>
+
+        <button class="icon-btn" id="theme-toggle" type="button" title="Toggle Night Mode" aria-label="Toggle dark mode">
+          <span id="theme-icon">🌙</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-shell" id="app-shell">
+    <!-- Dynamic view mounts here -->
+  </main>
+
+  <button class="back-to-top" id="back-to-top" type="button" hidden>↑ Top</button>
+
+  <footer class="site-footer">
+    <p><strong>SWAYAM IKS Course (Dr. Roli Pradhan)</strong> — Handy Revision Notes &amp; Comprehensive Exam Prep Question Bank.</p>
+    <p class="footer-sub">Easy-English point-wise flowcharts &amp; solved answers • 100% offline-ready.</p>
+  </footer>
+
+  <script src="data-notes.js"></script>
+  <script src="data-questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
